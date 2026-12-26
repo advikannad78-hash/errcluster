@@ -1,0 +1,75 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "errcluster"
+version = "0.1.0"
+description = "Auto-Failure Clustering & Error Analyst for ML and LLM Evaluations — zero-dependency core with interactive HTML reports."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [
+    { name = "advikannad78-hash", email = "advikannad78-hash@users.noreply.github.com" },
+]
+keywords = [
+    "llm",
+    "evaluation",
+    "error-analysis",
+    "clustering",
+    "silhouette",
+    "tfidf",
+    "machine-learning",
+    "mlops",
+    "observability",
+    "confusion-matrix",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.optional-dependencies]
+ml = [
+    "numpy>=1.24",
+    "scikit-learn>=1.3",
+]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.5",
+]
+
+[project.urls]
+Homepage = "https://github.com/advikannad78-hash/errcluster"
+Repository = "https://github.com/advikannad78-hash/errcluster"
+Issues = "https://github.com/advikannad78-hash/errcluster/issues"
+
+[project.scripts]
+errcluster = "errcluster.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra -q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]

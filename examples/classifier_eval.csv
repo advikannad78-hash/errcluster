@@ -1,0 +1,47 @@
+id,input,expected,prediction,score,passed,latency_ms,model,channel
+clf-001,My invoice shows a duplicate charge for November.,billing,billing,0.96,true,25,ticket-bert-small,email
+clf-002,Please update our VAT number on monthly receipts.,billing,billing,0.94,true,32,ticket-bert-small,web
+clf-003,Why was my credit card declined during renewal?,billing,billing,0.91,true,39,ticket-bert-small,email
+clf-004,I was charged twice after canceling my annual plan.,billing,refund,0.22,false,46,ticket-bert-small,web
+clf-005,Please reverse the accidental enterprise seat upgrade charge.,billing,refund,0.18,false,53,ticket-bert-small,email
+clf-006,Billing admin cannot view invoice PDF after SSO change.,billing,account,0.30,false,60,ticket-bert-small,web
+clf-007,Requesting a refund for unused credits from last month.,refund,refund,0.95,true,22,ticket-bert-small,email
+clf-008,Can I get money back within the 30-day guarantee?,refund,refund,0.93,true,29,ticket-bert-small,web
+clf-009,Do you prorate refunds when downgrading billing tier?,refund,billing,0.28,false,36,ticket-bert-small,email
+clf-010,Order canceled but the charge still appears on my statement.,refund,billing,0.24,false,43,ticket-bert-small,web
+clf-011,Need reimbursement for duplicate invoice payment.,refund,billing,0.19,false,50,ticket-bert-small,email
+clf-012,Refund button throws 500 error in customer portal.,refund,technical,0.26,false,57,ticket-bert-small,web
+clf-013,Webhook deliveries are timing out with HTTP 504.,technical,technical,0.97,true,19,ticket-bert-small,email
+clf-014,Python SDK raises TLS handshake error on corporate proxy.,technical,technical,0.92,true,26,ticket-bert-small,web
+clf-015,Batch export job stuck in queued state for two hours.,technical,technical,0.90,true,33,ticket-bert-small,email
+clf-016,SSO SAML assertion fails after rotating identity certificate.,technical,account,0.32,false,40,ticket-bert-small,web
+clf-017,API key suddenly returns 401 unauthorized in CI pipeline.,technical,account,0.25,false,47,ticket-bert-small,email
+clf-018,Usage metering API shows wrong token count vs dashboard.,technical,billing,0.29,false,54,ticket-bert-small,web
+clf-019,How do I transfer workspace ownership to another member?,account,account,0.95,true,61,ticket-bert-small,email
+clf-020,Need to reset MFA device for a locked-out teammate.,account,account,0.93,true,23,ticket-bert-small,web
+clf-021,Enable SCIM provisioning for our Okta directory.,account,account,0.91,true,30,ticket-bert-small,email
+clf-022,Password reset email link redirects to blank 404 page.,account,technical,0.27,false,37,ticket-bert-small,web
+clf-023,Suspicious login alert from unfamiliar IP address.,account,security,0.31,false,44,ticket-bert-small,email
+clf-024,Where can I download your latest SOC 2 Type II report?,security,security,0.97,true,51,ticket-bert-small,web
+clf-025,Requesting IP allowlisting for production API endpoints.,security,security,0.94,true,58,ticket-bert-small,email
+clf-026,What encryption standards protect stored customer prompts?,security,security,0.92,true,20,ticket-bert-small,web
+clf-027,Need to enforce hardware key MFA across all admins.,security,account,0.33,false,27,ticket-bert-small,email
+clf-028,Audit log webhook missing role_updated events.,security,technical,0.29,false,34,ticket-bert-small,web
+clf-029,[Priority] My invoice shows a duplicate charge for November.,billing,billing,0.93,true,47,ticket-bert-small,slack
+clf-030,[Priority] Please update our VAT number on monthly receipts.,billing,billing,0.91,true,52,ticket-bert-small,slack
+clf-031,[Priority] Why was my credit card declined during renewal?,billing,billing,0.88,true,57,ticket-bert-small,slack
+clf-032,[Priority] I was charged twice after canceling my annual plan.,billing,refund,0.19,false,22,ticket-bert-small,slack
+clf-033,[Priority] Please reverse the accidental enterprise seat upgrade charge.,billing,refund,0.15,false,27,ticket-bert-small,slack
+clf-034,[Priority] Billing admin cannot view invoice PDF after SSO change.,billing,account,0.27,false,32,ticket-bert-small,slack
+clf-035,[Priority] Requesting a refund for unused credits from last month.,refund,refund,0.92,true,37,ticket-bert-small,slack
+clf-036,[Priority] Can I get money back within the 30-day guarantee?,refund,refund,0.90,true,42,ticket-bert-small,slack
+clf-037,[Priority] Do you prorate refunds when downgrading billing tier?,refund,billing,0.25,false,47,ticket-bert-small,slack
+clf-038,[Priority] Order canceled but the charge still appears on my statement.,refund,billing,0.21,false,52,ticket-bert-small,slack
+clf-039,[Priority] Need reimbursement for duplicate invoice payment.,refund,billing,0.16,false,57,ticket-bert-small,slack
+clf-040,[Priority] Refund button throws 500 error in customer portal.,refund,technical,0.23,false,22,ticket-bert-small,slack
+clf-041,[Priority] Webhook deliveries are timing out with HTTP 504.,technical,technical,0.94,true,27,ticket-bert-small,slack
+clf-042,[Priority] Python SDK raises TLS handshake error on corporate proxy.,technical,technical,0.89,true,32,ticket-bert-small,slack
+clf-043,[Priority] Batch export job stuck in queued state for two hours.,technical,technical,0.87,true,37,ticket-bert-small,slack
+clf-044,[Priority] SSO SAML assertion fails after rotating identity certificate.,technical,account,0.29,false,42,ticket-bert-small,slack
+clf-045,[Priority] API key suddenly returns 401 unauthorized in CI pipeline.,technical,account,0.22,false,47,ticket-bert-small,slack
+clf-046,[Priority] Usage metering API shows wrong token count vs dashboard.,technical,billing,0.26,false,52,ticket-bert-small,slack
